@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07142e">
+  <meta name="description" content="A little midnight-blue world made for Musuu. Happy New Year 2027.">
+  <title>For Musuu ✦ 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <div class="intro" id="intro" aria-label="Welcome">
+    <div class="intro-orbit"></div>
+    <div class="intro-flower" aria-hidden="true">✺</div>
+    <p class="intro-kicker">a tiny universe, made for</p>
+    <h1 class="intro-name" id="introName">Musuu</h1>
+    <p class="intro-sub">my favourite person under every sky</p>
+    <button class="enter-btn" id="enterBtn">Step into your little world <span>↗</span></button>
+    <div class="intro-bottom">31 DECEMBER · ONE VERY SPECIAL GIRL</div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Musuu home"><span class="brand-star">✳</span> for musuu</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#flowers">the flowers</a><a href="#scrapbook">2027</a><a href="#her">all about you</a><a href="#little-things">little surprises</a><a href="#letter">a letter</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A NEW CHAPTER · 2027</p>
+        <h2>To my <em>Musuu,</em><br>under a brand new sky.</h2>
+        <p class="hero-lede">A little place filled with sunshine, tiny details, and all the things I wanted to tell you as the year turns.</p>
+        <a class="text-link" href="#flowers">there's something for you <span>↓</span></a>
+      </div>
+      <div class="hero-art reveal">
+        <div class="moon"></div><div class="hero-spark spark-a">✧</div><div class="hero-spark spark-b">✦</div>
+        <div class="hero-label">THE WORLD LOOKS<br>BRIGHTER WITH YOU</div>
+        <div class="hero-year">20<span>27</span></div>
+        <div class="hero-stamp">A NEW<br>BEGINNING</div>
+      </div>
+      <div class="scroll-note">SCROLL SLOWLY <span>↓</span></div>
+    </section>
+
+    <section class="flower-section section" id="flowers" style="background:linear-gradient(180deg,#08162f 0%,#0b1d3b 100%);color:#f8f1e5;text-align:center;overflow:hidden;">
+      <div class="section-heading reveal"><p class="eyebrow">01 / A BOUQUET FOR YOU</p><h2>Because you deserve<br><em>all the sunshine.</em></h2><p class="muted">Not just one flower. A whole little sky of them.</p></div>
+      <div class="bouquet-wrap reveal" style="width:min(420px,86vw);max-width:420px;margin:0 auto;position:relative;">
+        <div class="bouquet-halo"></div>
+        <div class="coded-bouquet" style="width:100%;max-width:420px;margin:0 auto;position:relative;" role="img" aria-label="A hand-coded bouquet of golden sunflowers with green leaves, navy wrapping and a satin ribbon">
+          <svg class="bouquet-svg" width="420" height="474" style="display:block;width:100%;height:auto;max-width:420px;overflow:visible;" viewBox="0 0 620 700" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="seed" cx="42%" cy="35%"><stop stop-color="#5a351d"/><stop offset=".58" stop-color="#2b1b16"/><stop offset="1" stop-color="#120f12"/></radialGradient>
+              <linearGradient id="petalGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff19a"/><stop offset=".42" stop-color="#f9c83e"/><stop offset="1" stop-color="#d98213"/></linearGradient>
+              <linearGradient id="leafGreen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9cbd62"/><stop offset=".48" stop-color="#39764a"/><stop offset="1" stop-color="#173e35"/></linearGradient>
+              <linearGradient id="wrapNavy" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#355777"/><stop offset=".35" stop-color="#102b50"/><stop offset="1" stop-color="#07152e"/></linearGradient>
+              <linearGradient id="wrapTeal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b1d8cd"/><stop offset=".55" stop-color="#4f8d8b"/><stop offset="1" stop-color="#1d5361"/></linearGradient>
+              <linearGradient id="goldRibbon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0bd"/><stop offset=".5" stop-color="#d9a74d"/><stop offset="1" stop-color="#9e6829"/></linearGradient>
+              <filter id="flowerShadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur in="SourceAlpha" stdDeviation="5"/><feOffset dy="6"/><feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+              <g id="sunflower">
+                <g class="petal-ring">
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(22.5)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(45)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(67.5)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(90)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(112.5)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(135)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(157.5)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(180)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(202.5)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(225)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(247.5)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(270)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(292.5)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(315)"/>
+                  <ellipse cx="0" cy="-76" rx="17" ry="49" fill="url(#petalGold)" transform="rotate(337.5)"/>
+                </g>
+                <circle r="48" fill="#a66a26"/>
+                <circle r="43" fill="url(#seed)"/>
+                <g class="seed-dots" fill="#c28b45" opacity=".78">
+                  <circle cx="-25" cy="-17" r="2"/><circle cx="-8" cy="-31" r="2"/><circle cx="14" cy="-27" r="2"/><circle cx="29" cy="-10" r="2"/><circle cx="22" cy="17" r="2"/><circle cx="2" cy="30" r="2"/><circle cx="-20" cy="22" r="2"/><circle cx="-34" cy="4" r="2"/><circle cx="0" cy="-5" r="2.2"/><circle cx="12" cy="8" r="2"/><circle cx="-12" cy="9" r="2"/><circle cx="7" cy="-20" r="2"/><circle cx="-18" cy="-5" r="2"/>
+                </g>
+              </g>
+              <g id="leaf">
+                <path d="M0 0 C-48 -58 -42 -106 12 -124 C52 -77 45 -28 0 0Z" fill="url(#leafGreen)" stroke="#b2c77b" stroke-opacity=".4" stroke-width="2"/>
+                <path d="M0 -3 Q8 -55 12 -116" fill="none" stroke="#c3d18a" stroke-opacity=".65" stroke-width="2"/>
+                <path d="M7 -45 L-20 -70 M10 -66 L35 -89" fill="none" stroke="#c3d18a" stroke-opacity=".4" stroke-width="1.5"/>
+              </g>
+            </defs>
+            <g class="bouquet-stems" fill="none" stroke-linecap="round">
+              <path d="M310 270 Q295 410 306 595" stroke="#39764a" stroke-width="12"/>
+              <path d="M235 260 Q245 420 286 596" stroke="#4d8750" stroke-width="10"/>
+              <path d="M390 255 Q366 420 329 598" stroke="#2f6948" stroke-width="11"/>
+              <path d="M165 330 Q220 470 270 600" stroke="#4a8050" stroke-width="9"/>
+              <path d="M455 320 Q385 480 344 600" stroke="#39764a" stroke-width="9"/>
+            </g>
+            <g class="bouquet-leaves">
+              <use href="#leaf" transform="translate(275 420) rotate(-56) scale(.9)"/>
+              <use href="#leaf" transform="translate(345 450) rotate(52) scale(.9)"/>
+              <use href="#leaf" transform="translate(240 500) rotate(-72) scale(.72)"/>
+              <use href="#leaf" transform="translate(365 520) rotate(65) scale(.72)"/>
+              <use href="#leaf" transform="translate(305 365) rotate(12) scale(.65)"/>
+              <use href="#leaf" transform="translate(205 420) rotate(-78) scale(.65)"/>
+              <use href="#leaf" transform="translate(405 420) rotate(74) scale(.66)"/>
+            </g>
+            <g class="flower-head flower-back" filter="url(#flowerShadow)">
+              <use href="#sunflower" transform="translate(174 244) scale(.72) rotate(-12)"/>
+              <use href="#sunflower" transform="translate(438 245) scale(.76) rotate(12)"/>
+            </g>
+            <g class="flower-head flower-front" filter="url(#flowerShadow)">
+              <use href="#sunflower" transform="translate(305 154) scale(1.02) rotate(5)"/>
+              <use href="#sunflower" transform="translate(205 352) scale(.77) rotate(-8)"/>
+              <use href="#sunflower" transform="translate(405 355) scale(.8) rotate(9)"/>
+            </g>
+            <g class="baby-breath" fill="#fff0d9" stroke="#b4c7a0" stroke-width="1.5">
+              <path d="M125 290 Q150 220 112 170 M112 170 l-17 -18 M112 170 l17 -24 M125 290 l-30 -35 M470 300 Q500 225 520 180 M520 180 l-18 -18 M520 180 l18 -22 M470 300 l28 -34"/>
+              <circle cx="95" cy="151" r="7"/><circle cx="129" cy="145" r="6"/><circle cx="95" cy="255" r="6"/><circle cx="499" cy="162" r="7"/><circle cx="538" cy="158" r="6"/><circle cx="503" cy="251" r="6"/>
+            </g>
+            <g class="bouquet-wrap-paper">
+              <path d="M120 390 Q310 440 500 390 L410 660 Q310 685 210 660Z" fill="url(#wrapNavy)" stroke="#6c91a7" stroke-width="3"/>
+              <path d="M120 390 L245 445 L210 660 Q160 555 120 390Z" fill="#284b6d" opacity=".9"/>
+              <path d="M500 390 L375 445 L410 660 Q460 555 500 390Z" fill="#0a1c39" opacity=".95"/>
+              <path d="M165 405 Q250 440 310 430 Q370 440 455 405 L395 625 Q310 650 225 625Z" fill="url(#wrapTeal)" opacity=".85"/>
+              <path d="M165 405 Q240 468 310 430 Q385 468 455 405" fill="none" stroke="#d9bd80" stroke-width="4"/>
+              <path d="M190 425 Q260 470 310 445 Q365 470 430 425" fill="none" stroke="#d9bd80" stroke-opacity=".55" stroke-width="2"/>
+              <path d="M240 580 Q310 600 380 580" fill="none" stroke="#7da6a0" stroke-width="3"/>
+            </g>
+            <g class="bouquet-ribbon">
+              <path d="M310 540 C245 490 200 520 225 560 C244 590 280 570 310 550 C280 600 262 655 285 672 C309 688 320 610 318 552 C355 605 405 620 412 588 C420 555 365 530 310 540Z" fill="url(#goldRibbon)" stroke="#f5dba4" stroke-width="3"/>
+              <path d="M310 540 C260 505 226 527 245 550 C264 570 286 558 310 540Z" fill="#f1d28c" stroke="#fff0c5" stroke-width="2"/>
+              <path d="M310 540 C360 505 395 527 376 550 C357 570 334 558 310 540Z" fill="#c58e42" stroke="#f5dba4" stroke-width="2"/>
+              <path d="M300 535 Q310 522 323 537 L326 558 Q310 570 295 558Z" fill="#a96e30" stroke="#f5dba4" stroke-width="2"/>
+            </g>
+            <g class="bouquet-glints" fill="#fff0bc"><circle cx="95" cy="330" r="3"/><circle cx="515" cy="330" r="3"/><circle cx="120" cy="205" r="2"/><circle cx="490" cy="205" r="2"/></g>
+          </svg>
+        </div>
+        <span class="petal petal-one">✿</span><span class="petal petal-two">✿</span><span class="petal petal-three">✿</span>
+        <div class="bouquet-note"><span>✧</span> picked with love <span>✧</span></div>
+      </div>
+      <div class="flower-caption reveal"><span class="caption-rule"></span><p>For my favourite flower.<br><em>May your days always find their way to the light.</em></p><span class="caption-rule"></span></div>
+    </section>
+
+    <section class="scrapbook-section section" id="scrapbook">
+      <div class="scrapbook-paper reveal">
+        <div class="scrap-top"><span>THE NEXT CHAPTER</span><span>VOL. 01 · 2027</span></div>
+        <div class="scrap-title"><span>hello,</span><h2>HAPPY NEW<br><em>YEAR</em> 2027</h2><div class="sun-doodle">✺</div></div>
+        <p class="scrap-intro">Dear Jasmin, here's to another year of becoming, laughing, learning, and collecting the little moments that somehow become our favourite ones.</p>
+        <div class="photo-collage">
+          <figure class="photo-frame frame-large"><div class="photo-placeholder"><span>✧</span><b>YOUR PHOTO HERE</b><small>replace with a favourite picture</small></div><figcaption>the girl who makes ordinary days glow</figcaption></figure>
+          <figure class="photo-frame frame-small"><div class="photo-placeholder photo-blue"><span>♡</span><b>ADD A MEMORY</b><small>your favourite moment</small></div><figcaption>little things, big feelings</figcaption></figure>
+          <div class="tape tape-one"></div><div class="tape tape-two"></div>
+          <div class="scrap-sticker">GOOD<br>THINGS<br>ARE<br>COMING <span>✦</span></div>
+        </div>
+        <div class="scrap-footer"><span>made for my musuu</span><span>with a whole lot of love ♡</span></div>
+      </div>
+    </section>
+
+    <section class="her-section section" id="her">
+      <div class="section-heading reveal"><p class="eyebrow">02 / THE MAIN CHARACTER</p><h2>Little things about <em>you.</em></h2><p class="muted">The details that make you, you. Tap a card, Musuu.</p></div>
+      <div class="trait-grid" id="traitGrid">
+        <button class="trait-card reveal" data-trait="smile"><span class="trait-number">01</span><span class="trait-icon">☼</span><strong>That smile</strong><small>the one that changes the mood</small><span class="trait-open">tap to open ↗</span></button>
+        <button class="trait-card reveal" data-trait="laugh"><span class="trait-number">02</span><span class="trait-icon">♫</span><strong>Your laugh</strong><small>my favourite kind of noise</small><span class="trait-open">tap to open ↗</span></button>
+        <button class="trait-card reveal" data-trait="hair"><span class="trait-number">03</span><span class="trait-icon">〰</span><strong>Your hair</strong><small>just one of your pretty details</small><span class="trait-open">tap to open ↗</span></button>
+        <button class="trait-card reveal" data-trait="personality"><span class="trait-number">04</span><span class="trait-icon">✷</span><strong>Your personality</strong><small>soft, strong, and so very you</small><span class="trait-open">tap to open ↗</span></button>
+        <button class="trait-card reveal" data-trait="habits"><span class="trait-number">05</span><span class="trait-icon">♡</span><strong>Your little habits</strong><small>the tiny things I notice</small><span class="trait-open">tap to open ↗</span></button>
+        <button class="trait-card reveal" data-trait="height"><span class="trait-number">06</span><span class="trait-icon">↟</span><strong>Smol Musuu</strong><small>pocket-sized, top-tier adorable</small><span class="trait-open">tap to open ↗</span></button>
+        <button class="trait-card reveal trait-wide" data-trait="everything"><span class="trait-number">07</span><span class="trait-icon">✧</span><strong>All the little things</strong><small>the things you don't even realise make you special</small><span class="trait-open">tap to open ↗</span></button>
+      </div>
+    </section>
+
+    <section class="countdown-section section">
+      <div class="countdown-card reveal">
+        <div class="countdown-copy"><p class="eyebrow">THE YEAR TURNED IN NEPAL TIME</p><h2>Here's to <em>2027.</em></h2><p id="countdownMessage">Counting down to a fresh page, with you in my favourite thoughts.</p></div>
+        <div class="countdown" aria-label="Countdown to New Year Nepal time">
+          <div><strong id="days">00</strong><span>DAYS</span></div><i>:</i><div><strong id="hours">00</strong><span>HOURS</span></div><i>:</i><div><strong id="minutes">00</strong><span>MINUTES</span></div><i>:</i><div><strong id="seconds">00</strong><span>SECONDS</span></div>
+        </div>
+        <small class="timezone">NEPAL TIME · UTC +05:45</small>
+      </div>
+    </section>
+
+    <section class="surprises-section section" id="little-things">
+      <div class="section-heading reveal"><p class="eyebrow">03 / OPEN WHENEVER</p><h2>A few little <em>surprises.</em></h2><p class="muted">Some things are better when you discover them.</p></div>
+      <div class="envelope-row">
+        <button class="envelope-card reveal" data-note="note1"><span class="envelope-icon">✉</span><b>Open when you need a smile</b><small>a tiny reminder from me</small><span class="envelope-cta">open envelope ↗</span></button>
+        <button class="envelope-card reveal" data-note="note2"><span class="envelope-icon">✉</span><b>Open when the day feels long</b><small>you've got this, okay?</small><span class="envelope-cta">open envelope ↗</span></button>
+        <button class="envelope-card reveal" data-note="note3"><span class="envelope-icon">✉</span><b>Open just because</b><small>no reason needed</small><span class="envelope-cta">open envelope ↗</span></button>
+      </div>
+
+      <div class="cake-panel reveal">
+        <div class="cake-copy"><p class="eyebrow">A LITTLE CELEBRATION</p><h3>Make a wish,<br><em>Musuu.</em></h3><p>Tap the candles to blow them out. You can also try the microphone button if your browser allows it.</p><div class="cake-actions"><button class="pill-btn" id="blowBtn">Blow out the candles ✧</button><button class="mic-btn" id="micBtn" title="Use microphone">🎙 Try mic</button></div><p class="mic-status" id="micStatus" aria-live="polite">A click works perfectly too.</p></div>
+        <div class="cake-scene" id="cakeScene"><div class="cake-sparkles">✦　✧　✦</div><div class="flames"><span class="flame"></span><span class="flame"></span><span class="flame"></span></div><div class="candles"><i></i><i></i><i></i></div><div class="cake"><div class="icing"></div><div class="cake-side"></div><div class="cake-plate"></div></div><div class="cake-wish" id="cakeWish">wish made ✨</div></div>
+      </div>
+
+      <div class="wish-box reveal"><div class="wish-stars">✧ ✦ ✧</div><p class="eyebrow">A WISH FOR YOUR 2027</p><h3>May this year be kind<br>to your <em>beautiful heart.</em></h3><button class="outline-btn" id="wishBtn">Reveal your wish <span>↗</span></button><p class="wish-reveal" id="wishReveal" aria-live="polite">May you find reasons to smile on ordinary days, courage for the hard ones, and little bits of magic when you least expect them. You deserve good things, Musuu. ♡</p></div>
+      <button class="secret-trigger" id="secretTrigger">psst... there's one more thing <span>✦</span></button>
+    </section>
+
+    <section class="memory-section section" id="memories">
+      <div class="section-heading reveal"><p class="eyebrow">04 / OUR LITTLE ARCHIVE</p><h2>Pages we can <em>fill together.</em></h2><p class="muted">These spaces are waiting for your photos, dates, screenshots, and real stories.</p></div>
+      <div class="memory-grid">
+        <div class="memory-tile reveal"><span class="memory-icon">▧</span><h3>Photo roll</h3><p>Add the pictures you never want to lose.</p><span class="memory-placeholder">PHOTO PLACEHOLDERS</span></div>
+        <div class="memory-tile reveal"><span class="memory-icon">⌁</span><h3>Our moments</h3><p>Write down the memories that still make you smile.</p><span class="memory-placeholder">YOUR MEMORY GOES HERE</span></div>
+        <div class="memory-tile reveal"><span class="memory-icon">▤</span><h3>Little conversations</h3><p>Keep screenshots of the chats you want to remember.</p><span class="memory-placeholder">CHAT SCREENSHOT SLOT</span></div>
+        <div class="memory-tile reveal"><span class="memory-icon">✧</span><h3>Dates to keep</h3><p>Add the days that mean something to us.</p><span class="memory-placeholder">DD · MM · YYYY</span></div>
+      </div>
+      <p class="edit-hint">To add real memories, edit <code>script.js</code> and replace the clearly marked placeholders. Add photos to <code>assets/photos/</code> and update the image paths in the scrapbook markup.</p>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="letter-heading reveal"><p class="eyebrow">05 / BEFORE THE NEXT PAGE</p><h2>One last thing,<br><em>my Musuu.</em></h2><p>There's a letter tucked inside. Open it when you're ready.</p></div>
+      <button class="letter-envelope reveal" id="letterEnvelope" aria-expanded="false"><span class="letter-seal">M</span><span class="letter-envelope-label">A LETTER FOR JASMIN</span><span class="letter-open-hint">tap to open ♡</span></button>
+      <article class="letter-paper" id="letterPaper" aria-hidden="true">
+        <p class="letter-date">01 JANUARY 2027 · FOR MY MUSUU</p>
+        <h3>Dear Jasmin,</h3>
+        <p>Happy New Year, my Musuu. I hope this year brings you so many reasons to smile, because honestly, your smile is one of my favourite things. I hope you never forget how lovely you are — not just how you look, but the way your personality makes you so completely yourself.</p>
+        <p>I love the little things about you, even the ones you might not notice. Your laugh, your expressions, your habits, and all those tiny details that make an ordinary moment feel special. I’m grateful for the memories we’ve made, and I’m excited for all the ones we haven’t made yet.</p>
+        <p>I don’t need every day to be perfect. I just hope we keep choosing each other, keep understanding each other, and keep finding new reasons to laugh together. I hope we stay together for a long, long time and make a whole collection of beautiful memories along the way.</p>
+        <p>So here's to you, to us, and to every little adventure waiting in 2027. Keep being you, okay? And please remember that you’ll always be my Musuu.</p>
+        <p class="letter-sign">With lots of love,<br><em>your person ♡</em></p>
+        <p class="letter-foot">P.S. You’re still smol. This is not up for debate.</p>
+      </article>
+      <div class="final-line reveal">wherever the next year takes us,<br><em>save me a little place beside you.(dherei english vayo hola hai patat patar😓hehe</em> <span>✧</span></div>
+    </section>
+  </main>
+
+  <footer><span>MADE WITH LOVE, FOR JASMIN</span><span>✦</span><span>THE START OF 2027</span></footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card"><button class="modal-close" id="modalClose" aria-label="Close">×</button><span class="modal-star">✧</span><p class="eyebrow" id="modalEyebrow">A LITTLE NOTE</p><h2 id="modalTitle">For you</h2><p id="modalText"></p><span class="modal-sign">— always, your person ♡</span></div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
